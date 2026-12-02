@@ -46,7 +46,7 @@
             "priceCurrency": "USD"
           },
           "description": "A lightweight, always-on-screen Google Calendar desktop widget for Windows and macOS. Features seamless two-way sync, Google Tasks integration, multi-account support, and pinned desktop display.",
-          "softwareVersion": "1.9.4",
+          "softwareVersion": "1.9.5",
           "url": "https://cal-ondemand.com",
           "downloadUrl": "https://github.com/kidiksentrik/Calendar-On-Demand/releases",
           "author": {
@@ -329,6 +329,34 @@
         }
         .mac-copy-btn:hover { background:rgba(58,107,58,0.4); color:#fff; }
         .mac-copy-btn.copied { background:#3a6b3a; color:#fff; border-color:#7ec47e; }
+        .mac-badge-rec {
+            font-size:0.68rem; font-weight:700; letter-spacing:0.04em;
+            color:#7ec47e; background:rgba(58,107,58,0.28);
+            border:1px solid var(--border-green); border-radius:999px;
+            padding:2px 8px; margin-left:auto;
+        }
+        .mac-step-note {
+            font-size:0.78rem !important; color:var(--text-mute) !important;
+            margin-top:8px !important; line-height:1.5;
+        }
+        .mac-step-note code {
+            color:#a3e6a3; background:rgba(255,255,255,0.05);
+            padding:1px 5px; border-radius:4px; font-size:0.76rem;
+        }
+        .mac-manual-details {
+            background:rgba(255,255,255,0.015); border:1px solid var(--border);
+            border-radius:12px; padding:12px 16px; text-align:left;
+        }
+        .mac-manual-details summary {
+            cursor:pointer; font-size:0.84rem; font-weight:600;
+            color:var(--text-dim); list-style:none; display:flex;
+            align-items:center; justify-content:space-between;
+        }
+        .mac-manual-details summary::-webkit-details-marker { display:none; }
+        .mac-manual-details summary::after { content:'▾'; opacity:0.6; transition:transform 0.2s; }
+        .mac-manual-details[open] summary::after { transform:rotate(180deg); }
+        .mac-manual-body { margin-top:12px; font-size:0.82rem; color:var(--text-dim); line-height:1.55; }
+        .mac-manual-body p { margin:0 0 8px 0; }
         .mac-modal-footer {
             margin-top:20px; display:flex; justify-content:space-between;
             align-items:center; font-size:0.8rem; color:var(--text-mute);
@@ -834,8 +862,8 @@
 
         <div>
             <a href="#changelog" class="update-banner">
-                <span class="update-tag"><span class="pulse-dot"></span>v1.9.4 Released</span>
-                <span class="update-text">Glassmorphic Visual Polish, Completed-Event Sorting & Desktop Mode Fixes</span>
+                <span class="update-tag"><span class="pulse-dot"></span>v1.9.5 Released</span>
+                <span class="update-text">macOS Native Polish & Homebrew 1-Line Install, Drag-to-Duplicate Events & Google Tasks Fix</span>
                 <svg class="update-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
             </a>
         </div>
@@ -861,9 +889,9 @@
         </div>
 
         <div class="mac-guide-subtext">
-            <span>First time on macOS?</span>
+            <span>On macOS?</span>
             <button type="button" class="mac-guide-link" onclick="openMacModal(event)">
-                View 1-minute install guide
+                Install in 1 line with Homebrew
                 <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
             </button>
         </div>
@@ -1186,6 +1214,18 @@
             <p class="section-sub" style="margin-bottom:40px;">A running log of improvements, fixes, and new features.</p>
 
             <div class="changelog-list">
+                <div class="cl-item cl-visible">
+                    <div class="cl-version">v1.9.5 <span class="cl-date">Dec 02, 2026</span> <span class="cl-tag" style="background:rgba(52,199,89,0.18);color:#5cd67c;border:1px solid rgba(52,199,89,0.35);font-weight:700;">UPDATE</span></div>
+                    <div class="cl-body">
+                        <strong>macOS Native Polish &amp; Homebrew 1-Line Install, Drag-to-Duplicate Events &amp; Google Tasks Fix:</strong>
+                        <ul style="margin: 8px 0 4px 18px; line-height: 1.6; font-size: 0.88rem; color: var(--text-dim);">
+                            <li><strong>1-Line macOS Install &amp; Updates via Homebrew:</strong> Install with <code>brew install --cask kidiksentrik/tap/cal-ondemand</code> and update future releases with <code>brew upgrade --cask cal-ondemand</code>—automatically handling installation and Gatekeeper setup (<code>xattr -cr</code>) with zero manual Terminal steps.</li>
+                            <li><strong>Native macOS Menu Bar Mode, Focus Return &amp; <code>Esc</code> Fix:</strong> Added a crisp Retina menu bar icon (left-click to toggle, right-click for menu), hidden Dock footprint, all-Spaces/fullscreen overlay support, native <code>⌘</code>/<code>⌥</code> shortcut labels, GitHub release update checks, and a macOS-only <em>Auto-Hide on Outside Click</em> toggle that instantly returns focus to your previous app. Fixed macOS keyboard focus so <code>Esc</code> reliably closes modals, the Tasks drawer, and the widget itself.</li>
+                            <li><strong>Drag-to-Duplicate Events (<code>Ctrl+Drag</code> / <code>⌥+Drag</code> on Mac):</strong> Hold <code>Ctrl</code> (or <code>Option ⌥</code> on macOS) while dragging any event across the Month grid, Week timeline, or All-day bar to clone it with identical title, tags, color, location, description, and calendar.</li>
+                            <li><strong>Google Tasks <code>Clear completed</code> Permanent Cleanup Fix:</strong> Fixed an issue where cleared Google Tasks reappeared on the next sync; clearing now permanently deletes completed items across both single-list and multi-account <em>All Visible Accounts</em> views.</li>
+                        </ul>
+                    </div>
+                </div>
                 <div class="cl-item cl-visible">
                     <div class="cl-version">v1.9.4 <span class="cl-date">Nov 24, 2026</span> <span class="cl-tag" style="background:rgba(52,199,89,0.18);color:#5cd67c;border:1px solid rgba(52,199,89,0.35);font-weight:700;">PATCH</span></div>
                     <div class="cl-body">
@@ -1611,39 +1651,55 @@
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" style="color:#7ec47e"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg>
                     macOS Installation Guide
                 </div>
-                <div class="mac-modal-subtitle">Follow these quick steps to get Calendar-On-Demand running smoothly on your Mac.</div>
+                <div class="mac-modal-subtitle">Install &amp; update in one line with Homebrew — Gatekeeper setup is handled automatically.</div>
             </div>
 
             <div class="mac-step">
                 <div class="mac-step-title">
                     <span class="mac-step-num">1</span>
-                    Drag to Applications
+                    Install with Homebrew
+                    <span class="mac-badge-rec">RECOMMENDED</span>
                 </div>
-                <p>Open the downloaded <strong>.dmg</strong> file, and drag the <strong>Calendar-On-Demand</strong> icon into your <strong>Applications</strong> folder.</p>
+                <p>Open <strong>Terminal</strong> (<code>⌘ + Space</code> &rarr; "Terminal") and run:</p>
+                <div class="mac-code-box">
+                    <code id="mac-brew-install-code">brew install --cask kidiksentrik/tap/cal-ondemand</code>
+                    <button type="button" class="mac-copy-btn" onclick="copyMacCommand('mac-brew-install-code', this)">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                        Copy
+                    </button>
+                </div>
+                <p class="mac-step-note">Installs to Applications and clears Gatekeeper quarantine automatically. If Homebrew 7 asks to trust the tap, run <code>brew trust kidiksentrik/tap</code> once and retry.</p>
             </div>
 
             <div class="mac-step">
                 <div class="mac-step-title">
                     <span class="mac-step-num">2</span>
-                    One-time Gatekeeper Bypass
+                    Updating to New Releases
                 </div>
-                <p>Because this app is free and not signed through Apple's paid developer program ($99/year), macOS will block it on first launch. To unlock safely, open <strong>Terminal</strong> (<code>⌘ + Space</code> &rarr; type "Terminal") and run:</p>
+                <p>Whenever a new version drops, update in one command:</p>
                 <div class="mac-code-box">
-                    <code id="mac-cmd-code">xattr -cr /Applications/Calendar-On-Demand.app</code>
-                    <button type="button" class="mac-copy-btn" id="mac-copy-btn" onclick="copyMacCommand()">
+                    <code id="mac-brew-upgrade-code">brew upgrade --cask cal-ondemand</code>
+                    <button type="button" class="mac-copy-btn" onclick="copyMacCommand('mac-brew-upgrade-code', this)">
                         <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
                         Copy
                     </button>
                 </div>
             </div>
 
-            <div class="mac-step">
-                <div class="mac-step-title">
-                    <span class="mac-step-num">3</span>
-                    Ready to Launch!
+            <details class="mac-manual-details">
+                <summary>Don't use Homebrew? Manual .dmg install</summary>
+                <div class="mac-manual-body">
+                    <p>1. Open the downloaded <strong>.dmg</strong> and drag <strong>Calendar-On-Demand</strong> into <strong>Applications</strong>.</p>
+                    <p>2. Because the app is free and not Apple-notarized ($99/yr), unlock it once in Terminal:</p>
+                    <div class="mac-code-box">
+                        <code id="mac-cmd-code">xattr -cr /Applications/Calendar-On-Demand.app</code>
+                        <button type="button" class="mac-copy-btn" id="mac-copy-btn" onclick="copyMacCommand('mac-cmd-code', this)">
+                            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                            Copy
+                        </button>
+                    </div>
                 </div>
-                <p>Launch Calendar-On-Demand from Spotlight (<code>⌘ + Space</code>) or your Applications folder. When updating to new releases in the future, simply replace the app and re-run the command once.</p>
-            </div>
+            </details>
 
             <div class="mac-modal-footer">
                 <span>Free &amp; Open Source · No telemetry</span>
@@ -1809,10 +1865,13 @@
             }
         });
 
-        function copyMacCommand() {
-            const cmd = document.getElementById('mac-cmd-code').innerText.trim();
-            const btn = document.getElementById('mac-copy-btn');
+        function copyMacCommand(codeId = 'mac-cmd-code', btnEl = null) {
+            const codeNode = document.getElementById(codeId);
+            if (!codeNode) return;
+            const cmd = codeNode.innerText.trim();
+            const btn = btnEl || document.getElementById('mac-copy-btn');
             const showSuccess = () => {
+                if (!btn) return;
                 btn.innerHTML = '✓ Copied!';
                 btn.classList.add('copied');
                 setTimeout(() => {
