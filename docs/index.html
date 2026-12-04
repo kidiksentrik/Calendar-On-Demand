@@ -46,7 +46,7 @@
             "priceCurrency": "USD"
           },
           "description": "A lightweight, always-on-screen Google Calendar desktop widget for Windows and macOS. Features seamless two-way sync, Google Tasks integration, multi-account support, and pinned desktop display.",
-          "softwareVersion": "1.9.5",
+          "softwareVersion": "1.9.6",
           "url": "https://cal-ondemand.com",
           "downloadUrl": "https://github.com/kidiksentrik/Calendar-On-Demand/releases",
           "author": {
@@ -862,8 +862,8 @@
 
         <div>
             <a href="#changelog" class="update-banner">
-                <span class="update-tag"><span class="pulse-dot"></span>v1.9.5 Released</span>
-                <span class="update-text">macOS Native Polish & Homebrew 1-Line Install, Drag-to-Duplicate Events & Google Tasks Fix</span>
+                <span class="update-tag"><span class="pulse-dot"></span>v1.9.6 Released</span>
+                <span class="update-text">Multi-Monitor Layout Memory, Native macOS Template Tray Icon & Week View / Hotkey Fixes</span>
                 <svg class="update-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
             </a>
         </div>
@@ -1214,6 +1214,18 @@
             <p class="section-sub" style="margin-bottom:40px;">A running log of improvements, fixes, and new features.</p>
 
             <div class="changelog-list">
+                <div class="cl-item cl-visible">
+                    <div class="cl-version">v1.9.6 <span class="cl-date">Dec 04, 2026</span> <span class="cl-tag" style="background:rgba(52,199,89,0.18);color:#5cd67c;border:1px solid rgba(52,199,89,0.35);font-weight:700;">PATCH</span></div>
+                    <div class="cl-body">
+                        <strong>Multi-Monitor Layout Memory, Native macOS Template Tray Icon &amp; Week View / Hotkey Fixes:</strong>
+                        <ul style="margin: 8px 0 4px 18px; line-height: 1.6; font-size: 0.88rem; color: var(--text-dim);">
+                            <li><strong>Per-Display-Profile Layout Memory &amp; Dock/Wake Restore:</strong> Automatically remembers separate window positions and sizes for each monitor setup (e.g., office dual-monitor dock vs. standalone laptop) and seamlessly restores your calendar when plugging in an external display or waking from sleep. On macOS, multi-monitor setups stay visible when clicking other apps while single-display laptop mode keeps on-demand auto-hide.</li>
+                            <li><strong>True Transparent macOS Template Menu Bar Icon:</strong> Replaced the legacy non-transparent tray asset on macOS with crisp 18&times;18 (<code>@1x</code>) and 36&times;36 (<code>@2x</code>) monochrome template PNGs that automatically adapt to Light and Dark menu bars.</li>
+                            <li><strong>Week View Untitled Event Crash Fix:</strong> Fixed an issue where Google Calendar events without a title (<code>summary</code>) interrupted Week View rendering and caused remaining weekday columns to disappear. Untitled events now safely render as <code>(No title)</code> across all 7 days.</li>
+                            <li><strong>Task Rename Hotkey Guard &amp; Non-Latin IME Shortcuts:</strong> Fixed inline task renaming (<code>contentEditable</code>) accidentally triggering single-key hotkeys (<code>T</code>/<code>W</code>/<code>M</code>), and upgraded shortcut handling so <code>W</code>/<code>M</code>/<code>T</code>, <code>Ctrl/Cmd+F</code>, and macOS <code>Option+T</code> also work smoothly under Korean/CJK/non-Latin keyboard input modes.</li>
+                        </ul>
+                    </div>
+                </div>
                 <div class="cl-item cl-visible">
                     <div class="cl-version">v1.9.5 <span class="cl-date">Dec 02, 2026</span> <span class="cl-tag" style="background:rgba(52,199,89,0.18);color:#5cd67c;border:1px solid rgba(52,199,89,0.35);font-weight:700;">UPDATE</span></div>
                     <div class="cl-body">
