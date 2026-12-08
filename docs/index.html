@@ -46,7 +46,7 @@
             "priceCurrency": "USD"
           },
           "description": "A lightweight, always-on-screen Google Calendar desktop widget for Windows and macOS. Features seamless two-way sync, Google Tasks integration, multi-account support, and pinned desktop display.",
-          "softwareVersion": "1.9.6",
+          "softwareVersion": "1.9.7",
           "url": "https://cal-ondemand.com",
           "downloadUrl": "https://github.com/kidiksentrik/Calendar-On-Demand/releases",
           "author": {
@@ -862,8 +862,8 @@
 
         <div>
             <a href="#changelog" class="update-banner">
-                <span class="update-tag"><span class="pulse-dot"></span>v1.9.6 Released</span>
-                <span class="update-text">Multi-Monitor Layout Memory, Native macOS Template Tray Icon & Week View / Hotkey Fixes</span>
+                <span class="update-tag"><span class="pulse-dot"></span>v1.9.7 Released</span>
+                <span class="update-text">Windows Show Desktop Fix, Clickable macOS Update Badge & Production Tray Polish</span>
                 <svg class="update-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
             </a>
         </div>
@@ -1214,6 +1214,17 @@
             <p class="section-sub" style="margin-bottom:40px;">A running log of improvements, fixes, and new features.</p>
 
             <div class="changelog-list">
+                <div class="cl-item cl-visible">
+                    <div class="cl-version">v1.9.7 <span class="cl-date">Dec 08, 2026</span> <span class="cl-tag" style="background:rgba(242,153,74,0.18);color:#ffa24b;border:1px solid rgba(242,153,74,0.35);font-weight:700;">BUGFIX</span></div>
+                    <div class="cl-body">
+                        <strong>Windows &quot;Show Desktop&quot; Desktop Mode Fix, Production Tray Polish &amp; Clickable macOS Update Badge:</strong>
+                        <ul style="margin: 8px 0 4px 18px; line-height: 1.6; font-size: 0.88rem; color: var(--text-dim);">
+                            <li><strong>Windows Show Desktop (<code>Win+D</code>) Desktop Mode Fix:</strong> Fixed a regression on Windows 10/11 where clicking the bottom-right <em>Show Desktop</em> corner (or pressing <code>Win+D</code>) minimized or hid the calendar in <em>Stick to Desktop</em> mode. The widget now attaches cleanly to the Windows Desktop shell owner (<code>Progman</code> / <code>WorkerW</code>) with <code>SWP_NOOWNERZORDER</code> and minimization guards—staying behind open apps during normal work while remaining visible right on your desktop when showing desktop.</li>
+                            <li><strong>Clickable macOS In-App Update Badge:</strong> When a new release is available on macOS, the in-app update badge now displays a clickable <code>Update vX.Y.Z &#8599;</code> prompt that opens the one-click <code>brew upgrade --cask cal-ondemand</code> copy / GitHub Releases dialog directly.</li>
+                            <li><strong>Cleaner Production Tray Menu:</strong> Removed the developer-only <em>Open DevTools</em> menu item from packaged production builds while keeping it available during local development.</li>
+                        </ul>
+                    </div>
+                </div>
                 <div class="cl-item cl-visible">
                     <div class="cl-version">v1.9.6 <span class="cl-date">Dec 04, 2026</span> <span class="cl-tag" style="background:rgba(52,199,89,0.18);color:#5cd67c;border:1px solid rgba(52,199,89,0.35);font-weight:700;">PATCH</span></div>
                     <div class="cl-body">
