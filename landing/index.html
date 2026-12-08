@@ -1220,7 +1220,7 @@
                         <strong>Windows &quot;Show Desktop&quot; Desktop Mode Fix, Production Tray Polish &amp; Clickable macOS Update Badge:</strong>
                         <ul style="margin: 8px 0 4px 18px; line-height: 1.6; font-size: 0.88rem; color: var(--text-dim);">
                             <li><strong>Windows Show Desktop (<code>Win+D</code>) Desktop Mode Fix:</strong> Fixed a regression on Windows 10/11 where clicking the bottom-right <em>Show Desktop</em> corner (or pressing <code>Win+D</code>) minimized or hid the calendar in <em>Stick to Desktop</em> mode. The widget now attaches cleanly to the Windows Desktop shell owner (<code>Progman</code> / <code>WorkerW</code>) with <code>SWP_NOOWNERZORDER</code> and minimization guards—staying behind open apps during normal work while remaining visible right on your desktop when showing desktop.</li>
-                            <li><strong>Clickable macOS In-App Update Badge:</strong> When a new release is available on macOS, the in-app update badge now displays a clickable <code>Update vX.Y.Z &#8599;</code> prompt that opens the one-click <code>brew upgrade --cask cal-ondemand</code> copy / GitHub Releases dialog directly.</li>
+                            <li><strong>Clickable macOS In-App Update Badge:</strong> When a new release is available on macOS, the in-app update badge now displays a clickable <code>Update vX.Y.Z &#8599;</code> prompt that opens the one-click <code>brew update &amp;&amp; brew upgrade --cask cal-ondemand</code> copy / GitHub Releases dialog directly.</li>
                             <li><strong>Cleaner Production Tray Menu:</strong> Removed the developer-only <em>Open DevTools</em> menu item from packaged production builds while keeping it available during local development.</li>
                         </ul>
                     </div>
@@ -1701,7 +1701,7 @@
                 </div>
                 <p>Whenever a new version drops, update in one command:</p>
                 <div class="mac-code-box">
-                    <code id="mac-brew-upgrade-code">brew upgrade --cask cal-ondemand</code>
+                    <code id="mac-brew-upgrade-code">brew update &amp;&amp; brew upgrade --cask cal-ondemand</code>
                     <button type="button" class="mac-copy-btn" onclick="copyMacCommand('mac-brew-upgrade-code', this)">
                         <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
                         Copy
