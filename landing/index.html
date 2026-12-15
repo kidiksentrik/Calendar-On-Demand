@@ -48,7 +48,7 @@
             "priceCurrency": "USD"
           },
           "description": "A lightweight, always-on-screen Google Calendar desktop widget for Windows and macOS. Features seamless two-way sync, Google Tasks integration, multi-account support, and pinned desktop display.",
-          "softwareVersion": "1.9.8",
+          "softwareVersion": "1.9.9",
           "url": "https://cal-ondemand.com",
           "downloadUrl": "https://github.com/kidiksentrik/Calendar-On-Demand/releases",
           "author": {
@@ -864,8 +864,8 @@
 
         <div>
             <a href="#changelog" class="update-banner">
-                <span class="update-tag"><span class="pulse-dot"></span>v1.9.8 Released</span>
-                <span class="update-text">Pro Visual Live Preview, Native macOS Icon &amp; Polish</span>
+                <span class="update-tag"><span class="pulse-dot"></span>v1.9.9 Released</span>
+                <span class="update-text">Exact 24-Color Event Sync Across All Devices</span>
                 <svg class="update-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
             </a>
         </div>
@@ -1216,6 +1216,16 @@
             <p class="section-sub" style="margin-bottom:40px;">A running log of improvements, fixes, and new features.</p>
 
             <div class="changelog-list">
+                <div class="cl-item cl-visible">
+                    <div class="cl-version">v1.9.9 <span class="cl-date">Dec 15, 2026</span> <span class="cl-tag" style="background:rgba(242,153,74,0.18);color:#ffa24b;border:1px solid rgba(242,153,74,0.35);font-weight:700;">BUGFIX</span></div>
+                    <div class="cl-body">
+                        <strong>Exact 24-Color Event Preservation &amp; Cloud Sync:</strong>
+                        <ul style="margin: 8px 0 4px 18px; line-height: 1.6; font-size: 0.88rem; color: var(--text-dim);">
+                            <li><strong>True 24-Color Preservation (No More Gray/Merged Fallback):</strong> Previously, choosing palette shades beyond Google Calendar's 11 built-in colors (such as Cocoa Brown, Sand, Raspberry, or Teal) collapsed into the closest Google color (e.g., Graphite Gray) after sync. Calendar-On-Demand now stores your exact 24-color choice cleanly in Google Calendar's hidden <code>extendedProperties.private</code> metadata—with zero title or description tag clutter—while still syncing the closest native <code>colorId</code> to Google Calendar web and mobile.</li>
+                            <li><strong>Smart Web/Mobile Sync &amp; Full Action Parity:</strong> Exact 24-color shading now persists across Windows/macOS devices, drag-to-reschedule, <code>Ctrl/⌥+Drag</code> duplication, recurring series edits, and the edit dialog—and automatically respects any color change you later make directly in Google Calendar web or mobile.</li>
+                        </ul>
+                    </div>
+                </div>
                 <div class="cl-item cl-visible">
                     <div class="cl-version">v1.9.8 <span class="cl-date">Dec 15, 2026</span> <span class="cl-tag" style="background:rgba(52,199,89,0.18);color:#5cd67c;border:1px solid rgba(52,199,89,0.35);font-weight:700;">UPDATE</span></div>
                     <div class="cl-body">
