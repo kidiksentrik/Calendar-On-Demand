@@ -48,7 +48,7 @@
             "priceCurrency": "USD"
           },
           "description": "A lightweight, always-on-screen Google Calendar desktop widget for Windows and macOS. Features seamless two-way sync, Google Tasks integration, multi-account support, and pinned desktop display.",
-          "softwareVersion": "1.9.9",
+          "softwareVersion": "1.9.10",
           "url": "https://cal-ondemand.com",
           "downloadUrl": "https://github.com/kidiksentrik/Calendar-On-Demand/releases",
           "author": {
@@ -864,8 +864,8 @@
 
         <div>
             <a href="#changelog" class="update-banner">
-                <span class="update-tag"><span class="pulse-dot"></span>v1.9.9 Released</span>
-                <span class="update-text">Exact 24-Color Event Sync Across All Devices</span>
+                <span class="update-tag"><span class="pulse-dot"></span>v1.9.10 Released</span>
+                <span class="update-text">Reliable Startup Auto-Launch Fix & Seasonal Winter Snowfall ❄️</span>
                 <svg class="update-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
             </a>
         </div>
@@ -1216,6 +1216,17 @@
             <p class="section-sub" style="margin-bottom:40px;">A running log of improvements, fixes, and new features.</p>
 
             <div class="changelog-list">
+                <div class="cl-item cl-visible">
+                    <div class="cl-version">v1.9.10 <span class="cl-date">Dec 28, 2026</span> <span class="cl-tag" style="background:rgba(52,199,89,0.18);color:#5cd67c;border:1px solid rgba(52,199,89,0.35);font-weight:700;">UPDATE</span></div>
+                    <div class="cl-body">
+                        <strong>Reliable Windows &amp; macOS Auto-Launch Fix + Seasonal Winter Snowfall ❄️:</strong>
+                        <ul style="margin: 8px 0 4px 18px; line-height: 1.6; font-size: 0.88rem; color: var(--text-dim);">
+                            <li><strong>Windows &amp; macOS Startup Auto-Launch Fix &amp; Self-Healing:</strong> Fixed a bug where Windows auto-updates could silently wipe your startup registry entry while the in-app toggle still appeared enabled. Startup registration now survives every Windows auto-update and macOS Homebrew upgrade (via a native macOS LaunchAgent), automatically self-heals on first launch with zero user action, and shows a handy one-click <em>Open Settings</em> shortcut only if your OS Startup Apps list explicitly disabled launch.</li>
+                            <li><strong>Windows Cold-Boot Desktop Mode Settle Pass:</strong> Added a post-boot settle pass so <em>Stick to Desktop</em> mode reliably attaches behind open windows even when Windows finishes initializing <code>explorer.exe</code> a few seconds after login.</li>
+                            <li><strong>Seasonal Winter Snowfall ❄️ (Optional):</strong> Added a subtle, zero-distraction seasonal snowfall overlay to celebrate the holidays—enabled by default for the season and lightweight (0% CPU when hidden or disabled). You can toggle it off or back on anytime in <strong>Settings &rarr; Appearance &rarr; Winter Snowfall ❄️</strong>.</li>
+                        </ul>
+                    </div>
+                </div>
                 <div class="cl-item cl-visible">
                     <div class="cl-version">v1.9.9 <span class="cl-date">Dec 15, 2026</span> <span class="cl-tag" style="background:rgba(242,153,74,0.18);color:#ffa24b;border:1px solid rgba(242,153,74,0.35);font-weight:700;">BUGFIX</span></div>
                     <div class="cl-body">
